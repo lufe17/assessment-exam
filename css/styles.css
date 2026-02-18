@@ -1,0 +1,648 @@
+/*VARIABLES*/
+:root {
+    /*Colors*/
+    --color-primary-text: #222222;
+    --color-primary-title: #1FA4B3;
+    --color-primary-subtitle: #EB7F54;
+    --color-white: #ffffff;
+    --color-bg: #063046;
+
+    /*Font Sizes*/
+    --font-size-16: 16px;
+    --font-size-18: 18px;
+    --font-size-20: 20px;
+	--font-size-22: 22px;
+	--font-size-24: 24px;
+    --font-size-40: 40px;
+}
+
+/*CUSTOM FONT*/
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-SemiBold.eot');
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-SemiBold.woff2') format('woff2'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-SemiBold.woff') format('woff'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-ExtraBold.eot');
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-ExtraBold.woff2') format('woff2'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-ExtraBold.woff') format('woff'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-Medium.eot');
+    src: url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-Medium.woff2') format('woff2'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-Medium.woff') format('woff'),
+        url('../../../assessment-exam/assets/fonts/Montserrat/Montserrat-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*Global*/
+html, body {
+    overflow-x: hidden; 
+}
+
+body {
+    font-family: 'Montserrat';
+    font-size: var(--font-size-20);
+    font-weight: 500;
+    color: var(--color-primary-text);
+    line-height: 1em;
+}
+
+strong {
+    font-weight: bold;
+}
+
+.button {
+    font-size: var(--font-size-18);
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 18px 26px;
+    display: inline-block;
+}
+
+.button img {
+    width: 24px;
+    height: 24px;
+    margin: -3px 10px 0 0;
+    -o-object-fit: contain;
+       object-fit: contain;
+    display: inline-block;
+}
+
+.button.button-primary img {
+    width: 18px;
+    height: 18px;
+    margin: -3px 12px 0 0;
+}
+
+.button.button-primary {
+    background-color: var(--color-primary-title);
+}
+
+.button.button-secondary {
+    background-color: var(--color-primary-subtitle);
+}
+
+.button.button-primary:hover {
+    background-color: #84dde8;
+}
+
+.button.button-secondary:hover {
+    background-color: #e1b89b;
+}
+
+/*ANIMATIONS*/
+/*fadeInUp*/
+@-webkit-keyframes fadeInUp {
+    from {
+        opacity:0;
+        -webkit-transform: translatey(10px);
+        -moz-transform: translatey(10px);
+        -o-transform: translatey(10px);
+        transform: translatey(10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatey(0);
+        -moz-transform: translatey(0);
+        -o-transform: translatey(0);
+        transform: translatey(0);
+    }
+}
+@-moz-keyframes fadeInUp {
+    from {
+        opacity:0;
+        -webkit-transform: translatey(10px);
+        -moz-transform: translatey(10px);
+        -o-transform: translatey(10px);
+        transform: translatey(10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatey(0);
+        -moz-transform: translatey(0);
+        -o-transform: translatey(0);
+        transform: translatey(0);
+    }
+}
+@-o-keyframes fadeInUp {
+    from {
+        opacity:0;
+        -webkit-transform: translatey(10px);
+        -moz-transform: translatey(10px);
+        -o-transform: translatey(10px);
+        transform: translatey(10px);
+    }
+  
+    to {
+        opacity:1;
+        -webkit-transform: translatey(0);
+        -moz-transform: translatey(0);
+        -o-transform: translatey(0);
+        transform: translatey(0);
+    }
+}
+@keyframes fadeInUp {
+    from {
+        opacity:0;
+        -webkit-transform: translatey(10px);
+        -moz-transform: translatey(10px);
+        -o-transform: translatey(10px);
+        transform: translatey(10px);
+    }
+  
+    to {
+        opacity:1;
+        -webkit-transform: translatey(0);
+        -moz-transform: translatey(0);
+        -o-transform: translatey(0);
+        transform: translatey(0);
+    }
+}
+.in-up {
+    -webkit-animation-name: fadeInUp;
+    -moz-animation-name: fadeInUp;
+    -o-animation-name: fadeInUp;
+    animation-name: fadeInUp;
+    -webkit-animation-fill-mode: both;
+    -moz-animation-fill-mode: both;
+    -o-animation-fill-mode: both;
+    animation-fill-mode: both;
+     -webkit-animation-duration: 2s;
+    -moz-animation-duration: 2s;
+    -o-animation-duration: 2s;
+    animation-duration: 2s;
+    -webkit-animation-delay: .8s;
+    -moz-animation-delay: .8s;
+    -o-animation-duration: .8s;
+    -o-animation-delay: .8s;
+       animation-delay: .8s;
+}
+
+/** fadeInLeft **/
+@-webkit-keyframes fadeInLeft {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(-10px);
+        -moz-transform: translatex(-10px);
+        -o-transform: translatex(-10px);
+        transform: translatex(-10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@-moz-keyframes fadeInLeft {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(-10px);
+        -moz-transform: translatex(-10px);
+        -o-transform: translatex(-10px);
+        transform: translatex(-10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@-o-keyframes fadeInLeft {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(-100px);
+        -moz-transform: translatex(-100px);
+        -o-transform: translatex(-100px);
+        transform: translatex(-100px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@keyframes fadeInLeft {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(-100px);
+        -moz-transform: translatex(-100px);
+        -o-transform: translatex(-100px);
+        transform: translatex(-100px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+.in-left {
+    -webkit-animation-name: fadeInLeft;
+    -moz-animation-name: fadeInLeft;
+    -o-animation-name: fadeInLeft;
+    animation-name: fadeInLeft;
+    -webkit-animation-fill-mode: both;
+    -moz-animation-fill-mode: both;
+    -o-animation-fill-mode: both;
+    animation-fill-mode: both;
+     -webkit-animation-duration: .5s;
+    -moz-animation-duration: .5s;
+    -o-animation-duration: .5s;
+    animation-duration: .5s;
+    -webkit-animation-delay: .5s;
+    -moz-animation-delay: .5s;
+    -o-animation-duration: .5s;
+    -o-animation-delay: .5s;
+       animation-delay: .5s;
+}
+
+/** fadeInRight **/
+@-webkit-keyframes fadeInRight {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(10px);
+        -moz-transform: translatex(10px);
+        -o-transform: translatex(10px);
+        transform: translatex(10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@-moz-keyframes fadeInRight {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(10px);
+        -moz-transform: translatex(10px);
+        -o-transform: translatex(10px);
+        transform: translatex(10px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@-o-keyframes fadeInRight {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(100px);
+        -moz-transform: translatex(100px);
+        -o-transform: translatex(100px);
+        transform: translatex(100px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+@keyframes fadeInRight {
+    from {
+        opacity:0;
+        -webkit-transform: translatex(100px);
+        -moz-transform: translatex(100px);
+        -o-transform: translatex(100px);
+        transform: translatex(100px);
+    }
+    to {
+        opacity:1;
+        -webkit-transform: translatex(0);
+        -moz-transform: translatex(0);
+        -o-transform: translatex(0);
+        transform: translatex(0);
+    }
+}
+.in-right {
+    -webkit-animation-name: fadeInRight;
+    -moz-animation-name: fadeInRight;
+    -o-animation-name: fadeInRight;
+    animation-name: fadeInRight;
+    -webkit-animation-fill-mode: both;
+    -moz-animation-fill-mode: both;
+    -o-animation-fill-mode: both;
+    animation-fill-mode: both;
+     -webkit-animation-duration: .5s;
+    -moz-animation-duration: .5s;
+    -o-animation-duration: .5s;
+    animation-duration: .5s;
+    -webkit-animation-delay: .5s;
+    -moz-animation-delay: .5s;
+    -o-animation-duration: .5s;
+    -o-animation-delay: .5s;
+       animation-delay: .5s;
+}
+
+/*HEADER*/
+.top-nav {
+    background-color: var(--color-bg);
+    color: var(--color-white);
+}
+
+.top-nav .content-wrap p {
+    font-size: var(--font-size-16);
+    font-style: italic;
+    margin: 0 40px 0 0;
+}
+
+.top-nav .btn-wrap {
+    margin-bottom: -10px;
+    z-index: 1;
+}
+
+.logo {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.logo a {
+    z-index: 1;
+    position: relative;
+}
+
+.contact-info {
+    position: relative;
+}
+
+.contact-info a {
+    font-size: var(--font-size-16);
+    text-transform: uppercase;
+    font-weight: 500;
+    font-style: italic;
+    margin: 0;
+    color: var(--color-primary-subtitle);
+    text-decoration: none;
+}
+
+.contact-info a span {
+    font-size: var(--font-size-24);
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--color-primary-text);
+}
+
+.contact-info a:hover span {
+    color: var(--color-primary-subtitle);
+}
+
+.contact-info p {
+    font-size: var(--font-size-16);
+    text-transform: uppercase;
+    font-weight: 600;
+    font-style: italic;
+    margin: 0;
+}
+
+.bottom-image img {
+    margin: -100px 0;
+}
+
+.banner-section .banner-content {
+    padding-left: 160px;
+}
+
+.banner-section .banner-content .subtitle {
+    font-size: var(--font-size-22);
+    color: var(--color-primary-subtitle);
+    font-style: italic;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.banner-section .banner-content h1 {
+    font-size: var(--font-size-40);
+    color: var(--color-primary-title);
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.1em;
+    margin: 15px 0;
+}
+
+.banner-section .banner-content p {
+    line-height: 1.5em;
+}
+
+.banner-section .banner-image img {
+    width: 113%;
+}
+
+/*RESPONSIVE*/
+@media screen and (max-width: 1500px){
+    .banner-section .banner-image img {
+        width: 100%;
+    }
+
+    .bottom-image img {
+        width: 80%;
+        margin: -90px 0 -70px;
+    }
+}
+
+@media screen and (max-width: 1400px){
+    .button {
+        font-size: 16px;
+    }
+
+    .top-nav .content-wrap p {
+        font-size: 14px;
+    }
+
+    .banner-section .banner-content {
+        padding-left: 100px;
+    }
+
+    .banner-section .banner-content h1 {
+        font-size: 30px;
+    }
+
+    .banner-section .banner-content p {
+        font-size: 16px;
+    }
+
+    .bottom-image img {
+        margin: -80px 0 -70px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .logo img {
+        width: 33%;
+    }
+
+    .logo {
+        top: unset;
+        bottom: -10px;
+    }
+
+    header {
+        position: relative;
+    }
+
+    .top-nav .content-wrap {
+        -webkit-flex-wrap: wrap;
+            -ms-flex-wrap: wrap;
+                flex-wrap: wrap;
+        padding-top: 10px;
+    }
+
+    .top-nav .btn-wrap {
+        width: 100%;
+        -webkit-box-pack: end;
+        -webkit-justify-content: flex-end;
+           -moz-box-pack: end;
+            -ms-flex-pack: end;
+                justify-content: flex-end;
+        margin-top: 10px;
+    }
+
+    .top-nav .content-wrap p {
+        margin: 0;
+    }
+
+    .contact-info .row {
+        padding: 30px 0 3px !important;
+    }
+
+    .banner-section .banner-content h1 {
+        font-size: 25px;
+    }
+
+    .banner-section .banner-content .subtitle {
+        font-size: 18px;
+    }
+
+    .banner-section .banner-content {
+        padding-bottom: 10px;
+        padding-left: 125px;
+    }
+
+    .banner-section .banner-content p {
+        padding-bottom: 0 !important;
+    }
+
+    .banner-section .banner-content h1 {
+        font-size: 30px;
+    }
+
+    .banner-section .banner-image {
+        text-align: center;
+    }
+
+    .bottom-image img {
+        margin: -50px 0;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .banner-section {
+        background-position: 35% 0 !important;
+    }
+
+    .banner-section .banner-content {
+        padding: 0 0 40px;
+        text-align: center;
+    }
+
+    .banner-section .banner-image img {
+        width: 80%;
+    }
+
+    .banner-section .banner-content p {
+        padding-bottom: 20px !important;
+    }
+
+    .bottom-image img {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .top-nav .content-wrap p {
+        width: 100%;
+        text-align: center;
+    }
+
+    .button, .contact-info a, .contact-info p {
+        font-size: 14px;
+    }
+
+    .button img, .button.button-primary img {
+        margin-right: 5px;
+    }
+
+    .top-nav .btn-wrap {
+        -webkit-box-pack: center;
+        -webkit-justify-content: center;
+           -moz-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+    }
+
+    .contact-info a span {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 40%;
+    }
+
+    .banner-section .banner-content h1 {
+        font-size: 28px;
+    }
+
+    .banner-section .banner-content p {
+        padding-right: 0 !important;
+    }
+
+    .banner-section {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .bottom-image img {
+        margin: -30px 0;
+        width: 90%;
+    }
+
+    footer.pt-5.pb-5.mb-5 {
+        padding: 0 !important;
+    }
+}
