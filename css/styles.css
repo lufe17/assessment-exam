@@ -600,6 +600,10 @@ strong {
         text-align: center;
     }
 
+    .button {
+        padding: 14px 18px;
+    }
+
     .button, .contact-info a, .contact-info p {
         font-size: 14px;
     }
